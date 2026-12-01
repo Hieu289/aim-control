@@ -10,9 +10,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: List project files
-        run: ls -la
-
-      - name: Check source archive
+      - name: Check project
         run: |
+          ls -la
           unzip -l AIM_CONTROL_GitHub_Build.zip
